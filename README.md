@@ -26,7 +26,6 @@ A proposta é proporcionar uma experiência simples e intuitiva de aprendizagem,
 - **Análise de desempenho:** visualização de acertos, erros, percentual de aproveitamento e tempo utilizado.
 - **Revisão de respostas:** possibilidade de conferir as respostas após a conclusão.
 - **Histórico de resultados:** acompanhamento das tentativas realizadas.
-- **Gerenciamento de questões:** área administrativa para adicionar e excluir perguntas.
 
 ## Níveis dos simulados
 
