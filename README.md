@@ -67,34 +67,11 @@ As questões contemplam diferentes temas relacionados à formação de condutore
 
 Não é necessário instalar dependências para executar a versão atual do projeto.
 
-## Estrutura do repositório
-
-```text
-StartCNH/
-│
-├── assets/
-│   └── banner-startcnh.png
-│
-├── index.html
-│
-└── README.md
-```
-
 ## Observações técnicas
 
 O projeto utiliza o LocalStorage do navegador para armazenar informações localmente. Portanto, os dados não são sincronizados entre diferentes dispositivos ou navegadores.
 
 Esta versão possui finalidade acadêmica e demonstrativa. O armazenamento de senhas no LocalStorage não é adequado para uma aplicação em produção, sendo necessária a implementação de mecanismos seguros de autenticação para um ambiente real.
-
-## Equipe de desenvolvimento
-
-Projeto desenvolvido em grupo por estudantes do curso de Ciência da Computação:
-
-- Cauã Caldas do Prado
-- Emanuelle Lisboa Laporte Pinheiro
-- Lucas Paulino de Lima Rodrigues
-- Victor Teodoro Santos
-- Vitor Samuel Rodrigues Soares
 
 ## Contexto acadêmico
 
