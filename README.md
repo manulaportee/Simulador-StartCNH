@@ -1,4 +1,4 @@
-![StartCNH - Simulados Teóricos](assets/banner-startcnh.png)
+![StartCNH - Simulados Teóricos](assets/banner-startcnh.jpg)
 
 # StartCNH — Simulados Teóricos
 
